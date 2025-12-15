@@ -1,16 +1,41 @@
-## Hi there 👋
+# 👨‍💻 Обо мне
 
-<!--
-**IngushCoder/IngushCoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Привет! Я начинающий веб-разработчик с горячим желанием погрузиться в мир создания веб-приложений. Мой путь начался с основ frontend, и сейчас я активно расширяю свои знания в сторону backend-разработки. Верю в силу чистого кода, постоянного обучения и практики.
 
-Here are some ideas to get you started:
+## 🛠️ Мой технологический стек
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Направление   | Технологии                                                                 |
+|---------------|----------------------------------------------------------------------------|
+| **Frontend**  | HTML5, CSS3 (включая Flexbox/Grid), Vanilla JavaScript                     |
+| **Backend**   | **C#** (основы языка, изучаю ASP.NET Core), **Python** (Flask, FastAPI)    |
+| **Базы данных**| (Планирую изучить: SQL (PostgreSQL/MySQL), позже - Entity Framework / SQLAlchemy) |
+| **Инструменты**| Git, GitHub, VS Code / Visual Studio, Postman, командная строка            |
+
+## 📈 Что я сейчас делаю
+
+*   🔨 **Закрепляю основы:** Пишу небольшие проекты на чистом JavaScript для глубокого понимания языка.
+*   ⚙️ **Осваиваю бэкенд:** Прохожу курсы/читаю документацию по **ASP.NET Core** и **FastAPI**, чтобы понять архитектуру веб-приложений.
+*   🧪 **Практикуюсь:** Создаю простые CRUD-приложения (например, блог, todo-лист) на Flask и FastAPI.
+*   📚 **Изучаю:** Алгоритмы, структуры данных, паттерны проектирования (пока на базовом уровне).
+
+## 🎯 Мои цели
+
+1.  **Укрепить знания:** Довести навыки по текущему стеку до уверенного junior-уровня.
+2.  **Создать портфолио:** Наполнить профиль качественными учебными и пет-проектами.
+3.  **Внести вклад:** Со временем начать участвовать в open-source проектах.
+4.  **Найти команду:** Получить первую работу или стажировку в качестве веб-разработчика.
+
+## 📂 Пет-проекты
+
+Здесь будут появляться ссылки на мои проекты. Сейчас в работе:
+*   **[Название проекта 1]:** Краткое описание (например, "Веб-приложение для учета задач на FastAPI").
+*   **[Название проекта 2]:** Краткое описание (например, "Простой API на ASP.NET Core").
+
+## 📫 Как со мной связаться
+
+[![Telegram Badge](https://img.shields.io/badge/-Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yourname)
+[![Email Badge](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+
+---
+
+⭐️ *"Лучший способ предсказать будущее — создать его."* ⭐️
